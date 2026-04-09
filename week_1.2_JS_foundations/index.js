@@ -1,4 +1,4 @@
-//  sourve code is present by the developer
+//  source code is present by the developer
 // Users download the binary executable code (0s ans 1s)
 // this binary code is present in SSD
 // when the user opens the applcation this binary file goes to RAM
@@ -9,7 +9,7 @@ console.log("hello world");
 // console.log(a);
 
 // Js is dynamic language
-// bad for bid codebases->causes run time errors
+// bad for big codebases->causes run time errors
 let num=45;
 num="ehllo";
 // JS is single threaded language-> can use a single core of machine at a time
@@ -27,7 +27,7 @@ if(gender==="male"){
 //     console.log(i);
 // }
 let num1=45;
-num=56;
+num1=56;
 var num2=44; // Not used nowards due to large number of drawbacks 
 const num3=56;
 // num3=34; cannot change the value in case of const
